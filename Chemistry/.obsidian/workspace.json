@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "953f64b3215be21e",
+    "type": "split",
+    "children": [
+      {
+        "id": "0cb264f66d23e3fd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eb75a5b7946d2a5e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AB/2)Ionic Equilibrium.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2)Ionic Equilibrium"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3e2bc5fa43f2f6a0",
+    "type": "split",
+    "children": [
+      {
+        "id": "b7052b318637ed0d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eac5c9d00f0706c5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "077183953cce9c66",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "24490d1636af3d82",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8e8438f48d32f7fc",
+    "type": "split",
+    "children": [
+      {
+        "id": "8928dc259cc6ad58",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a668f65303d3fa9e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "AB/2)Ionic Equilibrium.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "a4968b5897a9658d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "AB/2)Ionic Equilibrium.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "ef33d4ee64c45bb6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2a1285a9fe4dd7aa",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b883ca7d7c96fe79",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "AB/2)Ionic Equilibrium.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "eb75a5b7946d2a5e",
+  "lastOpenFiles": [
+    "AB/3)Copper.md",
+    "AB/1)Volumetric Analysis.md",
+    "AB/2)Ionic Equilibrium.md",
+    "Pasted image 20260904165447.png",
+    "Pasted image 20260904154210.png",
+    "Pasted image 20260904153539.png",
+    "Pasted image 20260904151425.png",
+    "Pasted image 20260904135404.png",
+    "Pasted image 20260904135356.png",
+    "Copper.md",
+    "AB",
+    "Ionic Equilibrium.md",
+    "Volumetric analysis.md",
+    "Untitled.md",
+    "SKK"
+  ]
+}

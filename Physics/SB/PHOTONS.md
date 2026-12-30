@@ -26,6 +26,7 @@ The maximum wavelength required to take out an electron from the surface with ze
 
 Photo electric effect laws:-
 Directly propotional to the intensity of light
+threshold and stopping potential is independent to intensity of light
 
 Threshold frequency depends on the nature of metal used and independent to intensity of light
 

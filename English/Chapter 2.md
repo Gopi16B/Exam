@@ -23,3 +23,13 @@ so before anything happens she goes away
 
 2 or 3 months after baroda said should i invite governeil mrs refused but after 2 -3 months again mrs was like i have already gotten over him so youy can invite him now 
 i have overcome everything
+
+
+gaston baroda 
+misses baroda
+governail
+
+mr verma
+
+
+desire vs disciplane 

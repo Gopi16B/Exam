@@ -6,7 +6,7 @@ p type holes are major charge cariiers and in n type electrons are major charge 
 
 
 
-Forward biasing increases the flow of current 
+Forward biasing increases the flow of current in this p is connected to positive terminal and n type to negative so in p type the positive tereminal repels the major charge carriers hole and in n type it repels the major charge electrons so there is flow of charge in the diode
 
 backward biasing reduces the flow of curent
 
@@ -23,15 +23,15 @@ p type is when trivalent impurities is introduced
 
 Forward biased character
 
-From 0 voltage is increased with help of rheostat till certain point the current is 0 and after that poiont it will slowly increase till Vk certain p.d called knee voltage and after Vk the current suddenly increases.
+from 0 voltage when the voltage is increased gradually the current slightly increases till a certain point of voltage called knee voltage after what the current increases showing sharp curve i ngraph
 
-knee volt is the minimum forwart volt  at which the flow of current increases sharply
+knee voltage is the minimum voltage required for ocnduction fo forward bias PN junction diode
 
 
 backward biased character
 
-when reverse volt is applied from 0 the current slightly increases till a point called breakdown volt after that it sharply increases 
-so breakdown volt is minimum reverse volt at which the current sharply increases
+whne voltage is applie d the current stays nearly constant till a certain point V0 called breakdown voltage aftwer which the diode will dysfunction or break the potential barrier will break and the current will increase sharply 
+so breakdown voltage is the maximum voltage that can be applied to a reverse bias pn junction diode
 
 
 

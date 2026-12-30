@@ -29,9 +29,7 @@ The bottom molecule net force is 0
 for the q molecular net force is acting downward in small amount
 for the top molecule maximum forec is acting downward which makes it harder to escape 
 
-Since work must be done to take molecule from down to up the work done is converted to potential energy so the surface of liquid tries to minimizez its surface are to naturally minimizex the high potential energy molecules in the surface
-
-Liquiod surface tends to minimize its surface area 
+work is done against the downlaod cohersive force in bgirnging molecules from interipor to surface film which is stored as surface potential energy for stable equilibriu, a system tends to minmzie its surface potential energy hence free suerface of liquid tends to make low surface are
 
 
 The work done on icnreasing surface area against the surface tension of a liquid is called surface energy this give Potential energy 

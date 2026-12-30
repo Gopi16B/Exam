@@ -30,6 +30,8 @@ Efficiency of heat energy can be defined as the external work done by the amount
 
 
 carnot cycle
+
+
 isothermal expansion
 adiabatic expansion
 isothermal compression
